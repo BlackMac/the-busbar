@@ -147,6 +147,11 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-10-26 | Firmware | Victron SmartSolar MPPT RS 450/100 + 450/200 firmware v1.33 (20 Oct) — error #41 PV isolation failure (<100kΩ) now on GX + VRM (email alarm); previously VictronConnect only
 - 2026-10-26 | Monitoring | SolarAssistant beta 20 Oct — Docker on 64-bit Linux PC/NAS/VM, native charts replace Grafana, CSV export, REST history/forecast/grid-price, Devices page, Pylontech US3000D cells, Luxpower BT
 - 2026-10-26 | Industry | Dragonfly Energy 8-K (23 Oct) — stockholders' equity $(184,000) at 30 June vs Nasdaq 5550(b)(1) $2.5M; plan submitted 5 Oct; deadline 31 Dec 2026. NINTH Dragonfly/Battle Born appearance since May
+- 2026-11-02 | Battery | Panbo / Ben Stein cycle test part 3 (26 Oct) — Lead. WattCycle 12V 100Ah ($170) nearing 2,000 cycles, projected 2,592 (51.8% of 5,000 rating); Blue Heron Extreme 100Ah past 1,100, projected 3,607 (60.1% of 6,000); 100→10% SoC at ~0.5C/50A, 80% EOL, straight-line extrapolation; Blue Heron 40–45°C internal, projection 1,149 at 200 cycles → 3,378 at 1,000; WattCycle 143,149Ah / 1,823kWh delivered (<$0.10/kWh); capacity tests now every 20 cycles; flooded lead-acid comparison failed (boiled over), AGM next. Follows 2026-05-04 part 2
+- 2026-11-02 | Battery | WattCycle 48V 100Ah rack: WattCycle cycle data (30 Oct) — 50A, 58.4V/38.4V, default active balancing, 10 cycles: 106.034→105.508Ah (−0.496%), 105.986→105.224Ah (−0.719%); 10-battery × 200-cycle programme; 'preparing to open access' to BMS settings — vs Prowse `AqCuAC3dVxY` (29 Oct): earlier WattCycle statement said 100A but file labelled 50A, no profile, removed; balancer runs at all SoC; balancer-off on similar BMS reversed loss at 80A; no UL 1973. Follow-up to 2026-10-26 Lead. $10,000 offer claim omitted (unverified)
+- 2026-11-02 | Battery | Off-Grid Garage TDT 1001 BMS first look (`_ZYaFv7PUaA`, 27 Oct) — 16S 200A, 2A capacitive active balancer, 300×100×18mm, JK Inverter-BMS physical clone (holes/connectors/comms board); AU$225 / AU$245 w/ Wi-Fi vs JK AU$203 (no Wi-Fi); alarm thresholds + charge/discharge efficiency coefficients (99% default); Wi-Fi has no LAN-only mode; GX shows 0Ah available at 100% (bug persisted after new firmware); tested on 5Ah pack only
+- 2026-11-02 | Marine | Power Queen 12V 100Ah Group 24 Dual Purpose (release 27 Oct; page live 23 Sept) — 900CCA, 1,280Wh, ~22.7lb, IP67, self-heating, BT, 15% 'smart emergency power reserve' mechanism undocumented, 'complies with ABYC E-13' with no lab/cert named; $369.99 (compare $499.99), 5-yr warranty
+- 2026-11-02 | Marine | Signal K Server v2.34.0 (18 Oct) + v2.35.0/2.35.1 (24 Oct) — BLE GATT fixes (hung connect bounded, plugin claims released on stop, discovery paused during connect, release devices BlueZ drops), JWT secret moved out of security.json, 'reject path characters in identifiers' security fix; armv7 (Cerbo GX)/Node 20 plugin-CI job removed (PR #3101). NOTE: 2026-10-26 run log wrongly rejected v2.34.0 as misdated
 
 ## Product Radar — Already Featured
 
@@ -250,6 +255,9 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-10-26 | Bluetti | Apex 200 — 2,560Wh, 3,200W/120V (3,600W w/ expansion), built-in TT-30R + 12V/30A Anderson, 3,000W solar (2,000W 60–280V + 1,000W LV), ~59.5lb, to 33kWh; no price; on sale 4 Nov (page) / US launch 5 Nov (PR)
 - 2026-10-26 | BigBattery | 12V HUSKY 2e — 314Ah/4kWh lower-cost HUSKY 2 INV variant, self-heating; no price/date/BMS current (announced 23 Oct). NEXUS 2 (16kWh, $2,990) covered as News 1 only, NOT in Radar
 - 2026-10-26 | Redodo | Apex Mini 24V 125Ah — 3,200Wh, IP67, BT, dual-mode heating, 52.47lb, $629.99; headline figures identical to Power Queen 24V 125Ah (2026-06-01)
+- 2026-11-02 | TDT | TDT 1001 16S 200A BMS — AU$225 / AU$245 with Wi-Fi (per Off-Grid Garage); JK form-factor clone, no LAN-only Wi-Fi (News 2 + Radar)
+- 2026-11-02 | Power Queen | 12V 100Ah Group 24 Dual Purpose — 900CCA, 15% reserve, $369.99 (News 3 + Radar)
+- 2026-11-02 | LiTime | 12V 10A GaN Lithium Battery Charger — 14.6V/10A/146W, IP67, fanless, 0V wake, CE/FCC/RoHS only, $99.99 sale ($149.99 list), pre-order ships 11 Nov (release 28 Oct)
 
 ## Recalls — Already Covered
 
@@ -301,6 +309,9 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-10-26 | Alliance RV | NHTSA 26V680000 (report 16 Oct) — 3,686 2025–2027 Valor / 2026–2027 Delta; power-seat cord fuse (same wording as Lippert 26E070000); replace cord; letters 7 Dec
 - 2026-10-26 | Forest River | NHTSA 26V686000 (426-2107, report 20 Oct) — 215 2023–2026 Pause; wrong connector on 12V solar panel wires; new connector; letters 28 Nov
 - 2026-10-26 | (NHTSA check) | ≥10 Oct: 24 campaigns; no new MaxxAir Maxxfan builder. Alliance RV #26V324 passed over a NINTH time
+- 2026-11-02 | Heartland | NHTSA 26V710000 (Heartland 990182, report 27 Oct) — 518 2024 Torque/Bighorn/Cyclone + 2022–2023 Gravity/Road Warrior fifth wheels; power-seat cord fuse (Lippert 26E070000 wording); harness + cord replaced; letters 30 Nov
+- 2026-11-02 | Ember RV | NHTSA 26V714000 (report 28 Oct) — 259 2024 E-Series travel trailers; same power-seat cord fuse defect; cord replaced; letters 23 Nov. Third OEM after Alliance 26V680000
+- 2026-11-02 | (NHTSA check) | ≥20 Oct: 28 campaigns; no new MaxxAir Maxxfan builder. CPSC HAIARA W5 PRO power bank (29 Oct, ~11,000) out of scope. Alliance RV #26V324 passed over a TENTH time
 
 ## Background Deep-Dives — Already Done
 
@@ -336,6 +347,7 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-10-19 | standards_explainer | "A balancer's current rating tells you how many hours it needs" — keyed to Cleversolarpower News 2; drift in Ah vs balance current in mA; 6.5Ah gap = ~295h @22mA / ~186h @35mA / ~33h @200mA / ~11h @0.6A (our arithmetic); charge-only top balancers get ~1 balancing hour/day (Marine How To 3.40V/15mV/30–100mA) → ~half a year; balance current + activation + at-rest behaviour + cell drift rate all unpublished on drop-in datasheets; ties to JK V22 0.6A (2026-09-14)
 
 - 2026-10-26 | standards_explainer | "A fuse protects the wire, so it goes where the current comes from" — keyed to the K.Z./Forest River/Alliance recall cluster; OCP sized to wire not load (Marine How To); ABYC E-11 7in / 72in battery-sheathed / 40in other-source-sheathed; charge line has sources at both ends; missing fuse passes every function test
+- 2026-11-02 | standards_explainer | "A cycle rating is a lab result with three conditions attached" — EVE MB31 8,000 cycles at 25°C / 0.5P / to 70% SOH vs Panbo's 80% EOL at 40–45°C; extrapolation non-linear (Blue Heron 1,149→3,378 projection); 10-cycle WattCycle data straight-lined gives ~280–400 cycles (our arithmetic) to show short tests can't be extrapolated either way
 
 ## Community Pulse — Threads & Discussions Already Featured
 
@@ -426,6 +438,10 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-10-26 | r/vandwellers | Heating a Tiny van / car without a diesel heater (23 Oct) — 2kW heater, no battery, hookup only, oversized
 - 2026-10-26 | r/vandwellers | Van office setup for doing my job from the road (22 Oct) — 100Ah + 1000W inverter + Starlink Mini
 - METHOD NOTE (unchanged): RSS `summary` only; Reddit JSON blocked. r/diysolar/r/solar/r/liveaboard empty SEVENTH run running
+- 2026-11-02 | r/vandwellers | Is 70mm² cable enough for a MultiPlus-II 12/3000? (31 Oct) — 2×280Ah parallel, Lynx Distributor, 400A MEGA, ~1m, cable rated 485A; poster cites Victron 2×50mm²
+- 2026-11-02 | r/vandwellers | Living full-time in an electric campervan: traction battery for AC and all house loads? (29 Oct) — eSprinter/E-Transit/Master E-Tech, roof heat pump
+- 2026-11-02 | r/vandwellers | 120V ac outlet wiring (30 Oct) — SCD outlets, marine 12/3 pre-wired, Romex splice + WAGO behind panels question
+- METHOD NOTE (unchanged): RSS `summary` only; Reddit JSON blocked. r/diysolar/r/solar/r/liveaboard empty EIGHTH run running
 
 ## On the Bench — YouTube Videos Already Featured
 
@@ -478,3 +494,6 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-10-26 | `igbZJYw2Ujg` | DIY Solar Power with Will Prowse — One Bad LFP Cell... How to Diagnose and Fix! (16 Oct 2026) (Lead source)
 - 2026-10-26 | `4k_k6uk-QO0` | Off-Grid Garage — When the BMS wants you to buy a new battery, this trick may help to revive them. (23 Oct 2026) — 6S 18650 vacuum pack + external 5A active balancer
 (VERIFICATION RECORD 2026-10-26: unused in window — Prowse `XeL_TdzonVw` (24 Oct, 590W bifacial ground mount, residential); Explorist.life Shorts; Cleversolarpower/Marine How To/Mortons/Trek/HoboTech/FarOutRide nothing new; Gnarly Trades handle 404.)
+- 2026-11-02 | `AqCuAC3dVxY` | **DIY Solar Power with Will Prowse — WattCycle Exposed: Their Lab Data Confirms the Capacity Loss I Found** (29 Oct 2026) (FEATURED; maxresdefault; News 1 source)
+- 2026-11-02 | `_ZYaFv7PUaA` | Off-Grid Garage — The TDT-BMS - the Best of JK and PACE in one BMS? (27 Oct 2026) (News 2 source)
+(VERIFICATION RECORD 2026-11-02: unused in window — Cleversolarpower `brPtMG0rn4w` (28 Oct, 300Ah buying-guide roundup, unreliable caption brand names); Prowse `G1S62F-88R8` (EV, out of scope); Explorist.life Shorts; HoboTech/Mortons/Trek/Panbo/Marine How To/FarOutRide nothing in window. Method: yt-dlp + youtube_transcript_api; TranscriptAPI no_active_paid_plan.)
