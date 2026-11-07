@@ -152,6 +152,13 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-02 | Battery | Off-Grid Garage TDT 1001 BMS first look (`_ZYaFv7PUaA`, 27 Oct) — 16S 200A, 2A capacitive active balancer, 300×100×18mm, JK Inverter-BMS physical clone (holes/connectors/comms board); AU$225 / AU$245 w/ Wi-Fi vs JK AU$203 (no Wi-Fi); alarm thresholds + charge/discharge efficiency coefficients (99% default); Wi-Fi has no LAN-only mode; GX shows 0Ah available at 100% (bug persisted after new firmware); tested on 5Ah pack only
 - 2026-11-02 | Marine | Power Queen 12V 100Ah Group 24 Dual Purpose (release 27 Oct; page live 23 Sept) — 900CCA, 1,280Wh, ~22.7lb, IP67, self-heating, BT, 15% 'smart emergency power reserve' mechanism undocumented, 'complies with ABYC E-13' with no lab/cert named; $369.99 (compare $499.99), 5-yr warranty
 - 2026-11-02 | Marine | Signal K Server v2.34.0 (18 Oct) + v2.35.0/2.35.1 (24 Oct) — BLE GATT fixes (hung connect bounded, plugin claims released on stop, discovery paused during connect, release devices BlueZ drops), JWT secret moved out of security.json, 'reject path characters in identifiers' security fix; armv7 (Cerbo GX)/Node 20 plugin-CI job removed (PR #3101). NOTE: 2026-10-26 run log wrongly rejected v2.34.0 as misdated
+- 2026-11-09 | Battery | Marine How To / Rod Collins LiThink 12V 334Ah Mini Pro deep-dive (6 Nov, `Qc47VaR_jFc`) — Lead. 341.53Ah; 4mV after 120A (0.36C) recharge; JBD BMS 200mA passive from 3.3V/10mV, post-charge balancing; 80V FETs; no OCP/FCP; heating only while charging ≥10A; SCP 1,120A; 300A continuous failed, BMS positive terminal 243° (°F inferred, ~117°C) after 10 min at 302A from unequal-length 6 AWG/busbar paths; upside-down lugs on crimp shoulder; 167A/30 min still hot on unfixed side. Collins: LiThink changed site to 300A/5 min + 0.5C 167A; LiThink US+DE pages 8 Nov say 300A/5 min + 200A long-term. $599.99 (compare $1,149.99), €499.99. Affiliate link withheld. NOT LiTime
+- 2026-11-09 | Battery | Marine How To OCP/FCP explainer (4 Nov, `dkR_sv7h3ZI`) — BMS 'full charge protection' opens charge FET (one product 14V/<~3A); discharge through body diode ~0.6V drop → paralleled batteries drift (LiTime pair 100% vs 27%); non-disclosers per Collins: LiTime, Redodo, Power Queen, Humsienk, Dyness; disclosers WattCycle, Epoch (Epoch dropped it except early V1); WattCycle compatibility/exact-match modes; workaround charge just below threshold (13.9V) + bench-supply rebalance
+- 2026-11-09 | Battery | Victron Lithium SuperPack NG 25.6V/200Ah (BAT524120740) + 51.2V/100Ah (BAT548110740) available (2 Nov) — 5,120Wh, 871×198×173mm, 41kg, no series, unlimited parallel, EFS only (no CAN), heater 260W, 2,500 cycles @80% DoD; datasheet footnote 7: 2C 'max continuous' ≈ 10 min at 25°C from 100% SoC; no price
+- 2026-11-09 | Monitoring | Victron METSTRADE 2026 preview (blog 5 Nov; stand 01.541, 17–19 Nov) — Koro 640 GX S (12/24V DC distribution hub: 2 MPPT + DC-DC + battery monitor + fused busbars + GX; no ratings), BMV-812 Smart (colour touchscreen, 12–48V, drop-in), Smart Alternator Sense (Orion XS accessory: RPM, alternator temp, voltage via VE.Smart; derate on temp/RPM; RPM engine-on detect), VE.Can BMS NG (March 2027, isolated VE.Can, solid-state potential-free ATC/ATD, 4A AUX). No prices
+- 2026-11-09 | Battery | EcoFlow DELTA 3000 Gen4 (3,072Wh, $1,299 EB) / 3800 Gen4 (3,763Wh, $1,699) launch 4 Nov — 3,600W/7,200W LFP, claimed 14W idle AC-on; HoboTech (`IVQpQDvaG7E`, 4 Nov) on 3800: 3,330Wh AC (88%) at 0.2C, ~11W idle w/ fridge mode, NO 12V output, alternator charging via separate 1,000W accessory, 30A outlet trips at 3,450–3,550W after 1 min, ~3,400W sustained; RIVER 260/520 Gen4 US pre-sale 24 Nov
+- 2026-11-09 | Battery | Will Prowse seven Amazon 48V rack batteries (`PBO2QLZ3mtQ`, 6 Nov) — Wirentech, Eco-Worthy Cubix 100 + 100 Pro, two Vatrer, Humsienk, NewtiPower; only NewtiPower + Humsienk had visible Class 9 labels; capacity: Humsienk 1st, Cubix 100 + Wirentech short; 100A cycling: Wirentech OCP immediately, Humsienk throttled to 10A, Cubix 100 Pro <3 cycles (software update blamed), newer Vatrer only one passing both; Humsienk teardown weld hole (later: not into cell), heat marks, loose cells → do-not-recommend; Cubix 100 (UL) best build
+- 2026-11-09 | Battery | Cleversolarpower Power Queen 24V 125Ah teardown (`BcWmaeZ6BA4`, 5 Nov; review unit from Power Queen) — 132Ah at 25A; Lishen cells end-2025, datasheet 3,000 @80% DoD vs PQ 4,000 @100% claim; 2 heat pads × 5A, below 10A charge takes rest from battery; smart warm-up mode self-heats with no charger; ~63°C pad/cell after 15 min; app needs account, no cell voltages; ~88mA balance; $680. Follow-up to 2026-06-01 launch item
 
 ## Product Radar — Already Featured
 
@@ -258,6 +265,9 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-02 | TDT | TDT 1001 16S 200A BMS — AU$225 / AU$245 with Wi-Fi (per Off-Grid Garage); JK form-factor clone, no LAN-only Wi-Fi (News 2 + Radar)
 - 2026-11-02 | Power Queen | 12V 100Ah Group 24 Dual Purpose — 900CCA, 15% reserve, $369.99 (News 3 + Radar)
 - 2026-11-02 | LiTime | 12V 10A GaN Lithium Battery Charger — 14.6V/10A/146W, IP67, fanless, 0V wake, CE/FCC/RoHS only, $99.99 sale ($149.99 list), pre-order ships 11 Nov (release 28 Oct)
+- 2026-11-09 | LiThink | 12V 334Ah Mini Pro — EVE LF334, JBD 300A-labelled BMS, 200A long-term per page (167A per Collins), self-heating, IP65, 383×204×268mm, ~28kg; $599.99 / €499.99 (Lead + Radar)
+- 2026-11-09 | Victron Energy | Lithium SuperPack 51.2V/100Ah NG (+ 25.6V/200Ah sibling) — 5,120Wh, no series, no CAN, 41kg; no price (News 2 + Radar). Distinct from SuperPack NG 12.8V/100Ah (2026-04-21)
+- 2026-11-09 | EcoFlow | DELTA 3000 Gen4 — 3,072Wh, 3,600W, $1,299 early-bird; no 12V output (News 4 + Radar)
 
 ## Recalls — Already Covered
 
@@ -312,6 +322,7 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-02 | Heartland | NHTSA 26V710000 (Heartland 990182, report 27 Oct) — 518 2024 Torque/Bighorn/Cyclone + 2022–2023 Gravity/Road Warrior fifth wheels; power-seat cord fuse (Lippert 26E070000 wording); harness + cord replaced; letters 30 Nov
 - 2026-11-02 | Ember RV | NHTSA 26V714000 (report 28 Oct) — 259 2024 E-Series travel trailers; same power-seat cord fuse defect; cord replaced; letters 23 Nov. Third OEM after Alliance 26V680000
 - 2026-11-02 | (NHTSA check) | ≥20 Oct: 28 campaigns; no new MaxxAir Maxxfan builder. CPSC HAIARA W5 PRO power bank (29 Oct, ~11,000) out of scope. Alliance RV #26V324 passed over a TENTH time
+- 2026-11-09 | (none) | Recalls & Safety SKIPPED — NHTSA ≥ 27 Oct: 12 campaigns, none in DC scope (Cummins 26V713000 trailer AC gensets, 479, loose voltage-selector switch — AC; Forest River 26V715000 fireplace). No new MaxxAir Maxxfan builder. Alliance RV #26V324 completion 5.78%, passed over an ELEVENTH time. CPSC: Bose S1 Pro packs #27065 out of scope. UK OPSS GEARLASSO charger rejected at border. EU Safety Gate unchecked
 
 ## Background Deep-Dives — Already Done
 
@@ -348,6 +359,7 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 
 - 2026-10-26 | standards_explainer | "A fuse protects the wire, so it goes where the current comes from" — keyed to the K.Z./Forest River/Alliance recall cluster; OCP sized to wire not load (Marine How To); ABYC E-11 7in / 72in battery-sheathed / 40in other-source-sheathed; charge line has sources at both ends; missing fuse passes every function test
 - 2026-11-02 | standards_explainer | "A cycle rating is a lab result with three conditions attached" — EVE MB31 8,000 cycles at 25°C / 0.5P / to 70% SOH vs Panbo's 80% EOL at 40–45°C; extrapolation non-linear (Blue Heron 1,149→3,378 projection); 10-cycle WattCycle data straight-lined gives ~280–400 cycles (our arithmetic) to show short tests can't be extrapolated either way
+- 2026-11-09 | standards_explainer | "'Max continuous' usually comes with a stopwatch" — Victron SuperPack NG footnote 7 (2C ≈ 10 min at 25°C from 100% SoC, OCP within 5s; recommended 0.5C) vs LiThink 300A/5 min + 200A long-term + surge table; admits our 2026-04-21 '2C continuous' omitted the condition; heat builds in low-mass joints/FET boards not cells, (300/167)² ≈ 3.2× heat; 3,000W ÷ 0.9 ÷ 12V ≈ 280A; useful rating = duration + ambient + starting SoC
 
 ## Community Pulse — Threads & Discussions Already Featured
 
@@ -442,6 +454,9 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-02 | r/vandwellers | Living full-time in an electric campervan: traction battery for AC and all house loads? (29 Oct) — eSprinter/E-Transit/Master E-Tech, roof heat pump
 - 2026-11-02 | r/vandwellers | 120V ac outlet wiring (30 Oct) — SCD outlets, marine 12/3 pre-wired, Romex splice + WAGO behind panels question
 - METHOD NOTE (unchanged): RSS `summary` only; Reddit JSON blocked. r/diysolar/r/solar/r/liveaboard empty EIGHTH run running
+- 2026-11-09 | r/vandwellers | I found 2nd hand Battle Born Batteries (bb10012) new never used (7 Nov) — warranty non-transferable, rests 13.19V
+- 2026-11-09 | r/diySolar | Felicity Solar LiFePO4 (BMS fw 1.1): balancer only ever touches cell 1 (7 Nov) — https://www.reddit.com/r/diySolar/comments/1xqg3ca/
+- 2026-11-09 | r/vandwellers | Predator Solar Panels (5 Nov) — folding panels for Predator 2,000W power station roof-mounted?
 
 ## On the Bench — YouTube Videos Already Featured
 
@@ -497,3 +512,7 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-02 | `AqCuAC3dVxY` | **DIY Solar Power with Will Prowse — WattCycle Exposed: Their Lab Data Confirms the Capacity Loss I Found** (29 Oct 2026) (FEATURED; maxresdefault; News 1 source)
 - 2026-11-02 | `_ZYaFv7PUaA` | Off-Grid Garage — The TDT-BMS - the Best of JK and PACE in one BMS? (27 Oct 2026) (News 2 source)
 (VERIFICATION RECORD 2026-11-02: unused in window — Cleversolarpower `brPtMG0rn4w` (28 Oct, 300Ah buying-guide roundup, unreliable caption brand names); Prowse `G1S62F-88R8` (EV, out of scope); Explorist.life Shorts; HoboTech/Mortons/Trek/Panbo/Marine How To/FarOutRide nothing in window. Method: yt-dlp + youtube_transcript_api; TranscriptAPI no_active_paid_plan.)
+- 2026-11-09 | `Qc47VaR_jFc` | **Marine How To — Li-Think 334Ah Heated Mini Battery Deep-Dive** (6 Nov 2026) (FEATURED; sddefault 640×480, maxres is placeholder; Lead source)
+- 2026-11-09 | `dkR_sv7h3ZI` | Marine How To — LiFePo4 Discharging Unevenly - A Solution (4 Nov 2026) (News 1 source)
+- 2026-11-09 | `PBO2QLZ3mtQ` | DIY Solar Power with Will Prowse — Amazon 48V Best Seller Server Rack Batteries Tested (6 Nov 2026) (News 5 source)
+- 2026-11-09 | `BcWmaeZ6BA4` | Cleversolarpower by Nick — Power Queen 24V 125Ah Teardown: Great Build, One Wrong Claim (5 Nov 2026) (News 6 source; review unit)
