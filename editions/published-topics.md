@@ -160,6 +160,12 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-09 | Battery | Will Prowse seven Amazon 48V rack batteries (`PBO2QLZ3mtQ`, 6 Nov) — Wirentech, Eco-Worthy Cubix 100 + 100 Pro, two Vatrer, Humsienk, NewtiPower; only NewtiPower + Humsienk had visible Class 9 labels; capacity: Humsienk 1st, Cubix 100 + Wirentech short; 100A cycling: Wirentech OCP immediately, Humsienk throttled to 10A, Cubix 100 Pro <3 cycles (software update blamed), newer Vatrer only one passing both; Humsienk teardown weld hole (later: not into cell), heat marks, loose cells → do-not-recommend; Cubix 100 (UL) best build
 - 2026-11-09 | Battery | Cleversolarpower Power Queen 24V 125Ah teardown (`BcWmaeZ6BA4`, 5 Nov; review unit from Power Queen) — 132Ah at 25A; Lishen cells end-2025, datasheet 3,000 @80% DoD vs PQ 4,000 @100% claim; 2 heat pads × 5A, below 10A charge takes rest from battery; smart warm-up mode self-heats with no charger; ~63°C pad/cell after 15 min; app needs account, no cell voltages; ~88mA balance; $680. Follow-up to 2026-06-01 launch item
 
+- 2026-11-16 | Industry | Dragonfly Energy Q3 2026 (8-K 12 Nov, 10-Q 13 Nov) — Lead. Net sales $12.174M (−23.8% YoY, below ~$13.5M guide); OEM $7.122M (−33.3%), DTC $4.802M (−4.7%); GM 27.0%; net loss $5.5M / $(6.7)M to common; adj EBITDA −$2.3M; cash $1.941M (from $18.27M YE2025); equity −$4.544M (−$184K at 30 June); Q3 10-Q: plans "do not alleviate substantial doubt" re going concern (Q2 10-Q said "have alleviated"); trucking $1.3M (>2× QoQ); Dakota revenue from Q1 2027; Q4 guide ~$12.5M / ~breakeven adj EBITDA incl. tariff refunds; warranties 5–10 yrs, accrued $901K; Prowse case legal fees excluded from adj EBITDA. TENTH Dragonfly/Battle Born appearance since May
+- 2026-11-16 | Safety | Off-Grid Garage Heltec HT-DC50ABP capacity tester (`m4wP24GIj6o`, 11 Nov; unit from Heltec) — 5–120V, 1–50A, 6,000W resistive; 48V ~50A 40 min → 1.66kWh/33Ah, 42–54°C inside; 3×30A automotive probe fuses not DC-rated above ~36V, no mains fuse, thin 240V wiring, exposed clips → Andy: not above 60V DC; graph screen resets results; no USB/BT; $487 Heltec Shopify
+- 2026-11-16 | Charging | HoboTech Renogy 12V/24V IP67 50A DC-DC with MPPT ("Renogy Pro") review (`9WlnzgvJmLg`, 10 Nov) — 750W combined solar+alternator, 50V max solar; 50A/770W from alternator; solar-priority confirmed (alternator 0A at 48V solar on truck; bench 48V raised over-voltage alarm); single shared negative for all inputs, manual asks for busbar, no fuses; LED-colour battery select; D+ wire; app lag 5–20s; list "over $400" per HoboTech (we said $373.99 on 2026-08-31); 60A due
+- 2026-11-16 | Battery | Will Prowse Roypow golf-cart battery, 5 years outdoors in Las Vegas (`9dafo24sUI0`, 9 Nov) — 94Ah of 105Ah (10.47% loss), two tests; gate-opener battery earlier lost 30%; charge trips >30–40A but 200A for 7 min; shut down at 100A continuous vs 130A rating; model discontinued, not named
+- 2026-11-16 | Monitoring | Cleversolarpower free Web Bluetooth BMS tool (`w37rPsb_YWU`, 13 Nov; cleversolarpower.com/bluetooth-tool) — read-only, Chrome/Edge/Opera (Bluefy on iOS), no app/account; cells, balancing, MOSFET, cycles, faults, multi-battery, copy-as-text; claims Power Queen, LiTime, Redodo, Eco-Worthy, WattCycle, Vatrer, SOK, Gobel + most JBD/JK/Pace; password-protected JBD unsupported, JK untested; SOK errored in demo; not stated open source
+
 ## Product Radar — Already Featured
 
 <!-- Format: - YYYY-MM-DD | Manufacturer | Product name -->
@@ -269,6 +275,11 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-09 | Victron Energy | Lithium SuperPack 51.2V/100Ah NG (+ 25.6V/200Ah sibling) — 5,120Wh, no series, no CAN, 41kg; no price (News 2 + Radar). Distinct from SuperPack NG 12.8V/100Ah (2026-04-21)
 - 2026-11-09 | EcoFlow | DELTA 3000 Gen4 — 3,072Wh, 3,600W, $1,299 early-bird; no 12V output (News 4 + Radar)
 
+- 2026-11-16 | Heltec Energy | HT-DC50ABP Battery Capacity Tester — 5–120V, 1–50A, 6,000W, standalone; $487 (Heltec Shopify) (News 1 + Radar)
+- 2026-11-16 | Renogy | 12V/24V IP67 50A DC-DC Battery Charger with MPPT — 750W combined, 50V solar, Bluetooth + CAN; "over $400" per HoboTech; NEWLY RELEVANT (first independent test), product already shipping by Aug 2026 (News 2 + Radar)
+- 2026-11-16 | Cleversolarpower | Bluetooth tool — free read-only browser BMS monitor (News 4 + Radar)
+- 2026-11-16 | Xanigo Marine | ZipStiks — 11in zip-tie cable-management strips, $112.50 per 50 (Panbo 10 Nov)
+
 ## Recalls — Already Covered
 
 <!-- Format: - YYYY-MM-DD | Manufacturer | Recall ID / short description -->
@@ -324,6 +335,8 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-02 | (NHTSA check) | ≥20 Oct: 28 campaigns; no new MaxxAir Maxxfan builder. CPSC HAIARA W5 PRO power bank (29 Oct, ~11,000) out of scope. Alliance RV #26V324 passed over a TENTH time
 - 2026-11-09 | (none) | Recalls & Safety SKIPPED — NHTSA ≥ 27 Oct: 12 campaigns, none in DC scope (Cummins 26V713000 trailer AC gensets, 479, loose voltage-selector switch — AC; Forest River 26V715000 fireplace). No new MaxxAir Maxxfan builder. Alliance RV #26V324 completion 5.78%, passed over an ELEVENTH time. CPSC: Bose S1 Pro packs #27065 out of scope. UK OPSS GEARLASSO charger rejected at border. EU Safety Gate unchecked
 
+- 2026-11-16 | (none) | Recalls & Safety SKIPPED — NHTSA ≥ 3 Nov: Winnebago Towable GVWR label, PACCAR/Daimler/Hendrickson driveline, Shyft tire label — none DC; no new MaxxAir Maxxfan builder; CPSC 5–15 Nov nothing in scope. Alliance RV #26V324 not rechecked this run
+
 ## Background Deep-Dives — Already Done
 
 <!-- Don't repeat the same angle on the same topic within ~6 months. Variation on the same subject is fine if the angle is genuinely different. -->
@@ -360,6 +373,8 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-10-26 | standards_explainer | "A fuse protects the wire, so it goes where the current comes from" — keyed to the K.Z./Forest River/Alliance recall cluster; OCP sized to wire not load (Marine How To); ABYC E-11 7in / 72in battery-sheathed / 40in other-source-sheathed; charge line has sources at both ends; missing fuse passes every function test
 - 2026-11-02 | standards_explainer | "A cycle rating is a lab result with three conditions attached" — EVE MB31 8,000 cycles at 25°C / 0.5P / to 70% SOH vs Panbo's 80% EOL at 40–45°C; extrapolation non-linear (Blue Heron 1,149→3,378 projection); 10-cycle WattCycle data straight-lined gives ~280–400 cycles (our arithmetic) to show short tests can't be extrapolated either way
 - 2026-11-09 | standards_explainer | "'Max continuous' usually comes with a stopwatch" — Victron SuperPack NG footnote 7 (2C ≈ 10 min at 25°C from 100% SoC, OCP within 5s; recommended 0.5C) vs LiThink 300A/5 min + 200A long-term + surge table; admits our 2026-04-21 '2C continuous' omitted the condition; heat builds in low-mass joints/FET boards not cells, (300/167)² ≈ 3.2× heat; 3,000W ÷ 0.9 ÷ 12V ≈ 280A; useful rating = duration + ambient + starting SoC
+
+- 2026-11-16 | trend_piece | "A ten-year warranty is only as good as the company behind it" — keyed to Dragonfly Lead: 5–10-yr warranties, $901K accrual on historical claims (age-onset failures not in history; Prowse creep claim, disputed), $1.9M cash + going-concern; Prowse 8 Nov "translation services" opinion (factory not party to warranty); Charged Reviews 20-pt warranty term; questions term doesn't answer (who warrants, published accounts — Expion360 $1.5M 30 June, registration, transfer — second-hand BB10012); LFP may outlast warrantor (Roypow 10%/5 yrs, Collins 17 yrs)
 
 ## Community Pulse — Threads & Discussions Already Featured
 
@@ -458,6 +473,10 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-09 | r/diySolar | Felicity Solar LiFePO4 (BMS fw 1.1): balancer only ever touches cell 1 (7 Nov) — https://www.reddit.com/r/diySolar/comments/1xqg3ca/
 - 2026-11-09 | r/vandwellers | Predator Solar Panels (5 Nov) — folding panels for Predator 2,000W power station roof-mounted?
 
+- 2026-11-16 | r/diySolar | Battery cable sizing 48v bus bar to 12kw inverter (12 Nov) — 3× 48V rack, 125A breakers, 260A, 1/0 vs M8 lugs fitting only 4 AWG — https://www.reddit.com/r/diySolar/comments/1xuoi9y/
+- 2026-11-16 | r/vandwellers | Van puck lights help needed! (12 Nov) — dim glow with switch off, out only when fuse pulled / disconnect opened, shared fuse block
+- 2026-11-16 | r/SolarDIY | How to wire battery monitor (14 Nov) — two 48V on common busbar, shunt B+ sense lead on busbar? — https://www.reddit.com/r/SolarDIY/comments/1xwb17l/
+
 ## On the Bench — YouTube Videos Already Featured
 
 <!-- Each VIDEO_ID appears at most once. New videos from the same channel are fine. -->
@@ -516,3 +535,8 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-09 | `dkR_sv7h3ZI` | Marine How To — LiFePo4 Discharging Unevenly - A Solution (4 Nov 2026) (News 1 source)
 - 2026-11-09 | `PBO2QLZ3mtQ` | DIY Solar Power with Will Prowse — Amazon 48V Best Seller Server Rack Batteries Tested (6 Nov 2026) (News 5 source)
 - 2026-11-09 | `BcWmaeZ6BA4` | Cleversolarpower by Nick — Power Queen 24V 125Ah Teardown: Great Build, One Wrong Claim (5 Nov 2026) (News 6 source; review unit)
+- 2026-11-16 | `m4wP24GIj6o` | **Off-Grid Garage — Heltec Capacity Tester HT-DC50ABP - Hottest and loudest device in my garage. But is it still good?** (11 Nov 2026) (FEATURED; sddefault 640×480, maxres placeholder; News 1 source; unit from Heltec)
+- 2026-11-16 | `9WlnzgvJmLg` | HOBOTECH — RENOGY PRO 50A DC To DC Battery Alternator Charger With MPPT Solar (10 Nov 2026) (News 2 source; discount code)
+- 2026-11-16 | `9dafo24sUI0` | DIY Solar Power with Will Prowse — I Left a Lithium Battery Outside in Las Vegas for 5 Years (9 Nov 2026) (News 3 + Background source)
+- 2026-11-16 | `w37rPsb_YWU` | Cleversolarpower by Nick — I Built A Bluetooth BMS Tool To Monitor Your Battery (13 Nov 2026) (News 4 source)
+(Linked as source only, NOT featured: Prowse `SVm5NpUD_KY` (8 Nov, "Veteran Owned, Eagle Approved, Made in China", Background quotes). Unused in window: Prowse `EW532YFxmF8` (13 Nov, whole-house backup), `wqHAUnoCIQQ` (10 Nov, hand-truck system); HoboTech `-XhbQWtTyEE` (13 Nov, BougeRV diesel heater). Mortons/Trek/Explorist/Panbo/FarOutRide/Current Connected stale; Gnarly Trades channel not found)
