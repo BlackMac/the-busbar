@@ -165,6 +165,12 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-16 | Charging | HoboTech Renogy 12V/24V IP67 50A DC-DC with MPPT ("Renogy Pro") review (`9WlnzgvJmLg`, 10 Nov) — 750W combined solar+alternator, 50V max solar; 50A/770W from alternator; solar-priority confirmed (alternator 0A at 48V solar on truck; bench 48V raised over-voltage alarm); single shared negative for all inputs, manual asks for busbar, no fuses; LED-colour battery select; D+ wire; app lag 5–20s; list "over $400" per HoboTech (we said $373.99 on 2026-08-31); 60A due
 - 2026-11-16 | Battery | Will Prowse Roypow golf-cart battery, 5 years outdoors in Las Vegas (`9dafo24sUI0`, 9 Nov) — 94Ah of 105Ah (10.47% loss), two tests; gate-opener battery earlier lost 30%; charge trips >30–40A but 200A for 7 min; shut down at 100A continuous vs 130A rating; model discontinued, not named
 - 2026-11-16 | Monitoring | Cleversolarpower free Web Bluetooth BMS tool (`w37rPsb_YWU`, 13 Nov; cleversolarpower.com/bluetooth-tool) — read-only, Chrome/Edge/Opera (Bluefy on iOS), no app/account; cells, balancing, MOSFET, cycles, faults, multi-battery, copy-as-text; claims Power Queen, LiTime, Redodo, Eco-Worthy, WattCycle, Vatrer, SOK, Gobel + most JBD/JK/Pace; password-protected JBD unsupported, JK untested; SOK errored in demo; not stated open source
+- 2026-11-23 | Marine | METSTRADE 2026 (17–19 Nov) — Lead. Mastervolt MLI Max 48/5400 (no capacity/current/price; '5400' ≈ 5.4kWh inferred from MLI Ultra naming) + CombiMaster 48/5000-70 (230V) 5,000W to 40°C, Power Assist, 3.5/4.5kW in 2027; DAME: MOTA H2 Marine One wins Electronic & Electrical, Svenner II (EPTechnologies, 51.2V 16.1kWh, 314Ah our arithmetic) + Digital Yacht SafeLi special mentions; Victron Koro 640 GX S / BMV-812 / Smart Alternator Sense still unpriced; >100 BMV-812 beta units at distributor meeting (Victron Community 19 Nov), history/trends/power-saving missing, language + keep-SOC bugs
+- 2026-11-23 | Safety | Will Prowse / owner teardown of Fortress Power eVault Max (`komkFokUdPo`, 18 Nov) — 2 of 5 packs (18.5kWh, 48V) daily cell-overvoltage disconnects for 3 yrs, 200–600mV spread, swollen cells, no inter-cell insulation, 3.29V on cell case + 12V bulb glows, <1,500 cycles vs 8,000/10-yr warranty, SmartShunt 1 of 5 at ~90% others 10–60%; Fortress says meets UL 1973; no recall
+- 2026-11-23 | Battery | JK PCN 13 Nov — JK-PB2A16S-10P/15P/20P V19→V24 hardware+firmware; terminal spacing 20.70→37.68mm; V19 copper bars don't fit; V24 firmware only; mixing V19/V24 'in the same battery pack' not recommended; new production batches, no cutover date
+- 2026-11-23 | Monitoring | Off-Grid Garage BMS full-cycle calibration (`BzdCg_k8PnQ`, 15 Nov) — Frankenstein 16S mixed 280/304Ah, TDT BMS; ~50A to 2.5V (cell 15) after 1.6kWh, 604mV spread, delta protection didn't trip; hot double-hole terminal (suspected anodised Al), reseat dropped cells 14–16 by 25–30mV; ~287Ah to 3.65V; BMS doesn't learn capacity (Pace/Seplos do), set 300Ah manually; matched SmartShunt within ~100mV
+- 2026-11-23 | Industry | Expion360 → Expion Energy (name effective 20 Aug); 21 Aug bought ~3,000-acre Eastern Louisiana oil & gas prospect $3.6M via $9.0M 8% convertible debentures (up to $91M more); CEO Kevin Sellers; lateral well by 15 Feb 2027; Q3 (16 Nov) net sales $2.1M (−10.4%), GM 43.4% incl ~$0.3M tariff refunds, op loss $1.4M, cash $5.2M; UL done on Group 27 140Ah, GC2H + EX1 submitted
+- 2026-11-23 | Marine | PBO (19 Nov) Bruce Carter, Sadler 29 Elektra electrical fire off Lizard Point — chartplotter blank 20:30, burning wires in engine box, reignited through all extinguishers, 18–24in from gas locker, RNLI paged 20:35, abandoned to 2.7m RIB, boat saved + rewired in 3 weeks; gel lead-acid, damaged alternator diode; Stuart James (Predator Batteries): regulator overcharge or poor/corroded earth; isolator status not stated
 
 ## Product Radar — Already Featured
 
@@ -279,6 +285,11 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-16 | Renogy | 12V/24V IP67 50A DC-DC Battery Charger with MPPT — 750W combined, 50V solar, Bluetooth + CAN; "over $400" per HoboTech; NEWLY RELEVANT (first independent test), product already shipping by Aug 2026 (News 2 + Radar)
 - 2026-11-16 | Cleversolarpower | Bluetooth tool — free read-only browser BMS monitor (News 4 + Radar)
 - 2026-11-16 | Xanigo Marine | ZipStiks — 11in zip-tie cable-management strips, $112.50 per 50 (Panbo 10 Nov)
+- 2026-11-23 | Mastervolt | MLI Max 48/5400 — 48V lithium, IP67, heater, e-Switch, DoD >90%, CZone/N2K/MasterBus; capacity/current/price not published (Lead + Radar)
+- 2026-11-23 | Mastervolt | CombiMaster 48/5000-70 (230V) — 5,000W to 40°C, Power Assist, parallel/3-phase; 3,500W/4,500W 2027; no price (Lead + Radar)
+- 2026-11-23 | EPTechnologies | Svenner II — DNV, 51.2V 16.1kWh, 111kg, 314A charge, 350A/15 min, 10,000 cycles @80% DoD; 'solid-state technology'; DAME special mention (Lead + Radar)
+- 2026-11-23 | JK BMS | JK-PB2A16S Inverter-BMS V24 (10P/15P/20P) — terminal spacing 20.70→37.68mm, V19 busbars don't fit; newer revision (News 2 + Radar)
+- 2026-11-23 | Victron Energy | BMV-812 Smart — beta-firmware units to distributors 19 Nov; no price/date (Lead + Radar). Previewed in 2026-11-09 story
 
 ## Recalls — Already Covered
 
@@ -336,6 +347,7 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-09 | (none) | Recalls & Safety SKIPPED — NHTSA ≥ 27 Oct: 12 campaigns, none in DC scope (Cummins 26V713000 trailer AC gensets, 479, loose voltage-selector switch — AC; Forest River 26V715000 fireplace). No new MaxxAir Maxxfan builder. Alliance RV #26V324 completion 5.78%, passed over an ELEVENTH time. CPSC: Bose S1 Pro packs #27065 out of scope. UK OPSS GEARLASSO charger rejected at border. EU Safety Gate unchecked
 
 - 2026-11-16 | (none) | Recalls & Safety SKIPPED — NHTSA ≥ 3 Nov: Winnebago Towable GVWR label, PACCAR/Daimler/Hendrickson driveline, Shyft tire label — none DC; no new MaxxAir Maxxfan builder; CPSC 5–15 Nov nothing in scope. Alliance RV #26V324 not rechecked this run
+- 2026-11-23 | (none) | Recalls & Safety SKIPPED — Heartland 26V710000 / Ember 26V714000 already covered 2026-11-02; CPSC Ororo PD10K-Pro heated-apparel power bank (27-097, 19 Nov, ~269 US) out of scope; Bose S1 Pro packs (5 Nov) out of scope. Alliance RV #26V324 not revisited
 
 ## Background Deep-Dives — Already Done
 
@@ -375,6 +387,7 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-09 | standards_explainer | "'Max continuous' usually comes with a stopwatch" — Victron SuperPack NG footnote 7 (2C ≈ 10 min at 25°C from 100% SoC, OCP within 5s; recommended 0.5C) vs LiThink 300A/5 min + 200A long-term + surge table; admits our 2026-04-21 '2C continuous' omitted the condition; heat builds in low-mass joints/FET boards not cells, (300/167)² ≈ 3.2× heat; 3,000W ÷ 0.9 ÷ 12V ≈ 280A; useful rating = duration + ambient + starting SoC
 
 - 2026-11-16 | trend_piece | "A ten-year warranty is only as good as the company behind it" — keyed to Dragonfly Lead: 5–10-yr warranties, $901K accrual on historical claims (age-onset failures not in history; Prowse creep claim, disputed), $1.9M cash + going-concern; Prowse 8 Nov "translation services" opinion (factory not party to warranty); Charged Reviews 20-pt warranty term; questions term doesn't answer (who warrants, published accounts — Expion360 $1.5M 30 June, registration, transfer — second-hand BB10012); LFP may outlast warrantor (Roypow 10%/5 yrs, Collins 17 yrs)
+- 2026-11-23 | trend_piece | "The hot spot is usually a joint, not a component" — OGG anodised terminal (25–30mV at ~14A ≈ 2mΩ, ~5W at 50A, our arithmetic), Cleversolarpower melted spring washers at 400A cranking, Elektra poor-earth theory, Eco-Worthy AC clamp; I²R; resistive joint reads low on discharge/high on charge vs capacity; JK V24 busbar fit
 
 ## Community Pulse — Threads & Discussions Already Featured
 
@@ -476,6 +489,10 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-16 | r/diySolar | Battery cable sizing 48v bus bar to 12kw inverter (12 Nov) — 3× 48V rack, 125A breakers, 260A, 1/0 vs M8 lugs fitting only 4 AWG — https://www.reddit.com/r/diySolar/comments/1xuoi9y/
 - 2026-11-16 | r/vandwellers | Van puck lights help needed! (12 Nov) — dim glow with switch off, out only when fuse pulled / disconnect opened, shared fuse block
 - 2026-11-16 | r/SolarDIY | How to wire battery monitor (14 Nov) — two 48V on common busbar, shunt B+ sense lead on busbar? — https://www.reddit.com/r/SolarDIY/comments/1xwb17l/
+- 2026-11-23 | DIYSolarForum | Fortress Power eVault Max 18.5kWh UL9540 Design Defect (Will Prowse, 18 Nov) — https://diysolarforum.com/threads/fortress-power-evault-max-18-5kwh-ul9540-design-defect.132740/
+- 2026-11-23 | DIYSolarForum | Short Circuit Output Protection fault — Fogstar 32kWh 48V into Sunsynk ACURE 7kW (14 Nov) — https://diysolarforum.com/threads/short-circuit-output-protection-fault-on-installing-fogstar-32kw-48v-battery-into-sunsynk-acure-7kw-inverter.132583/
+- 2026-11-23 | DIYSolarForum | Eco-Worthy 10kw Off-Grid AC wire clamps (21 Nov) — 6 AWG + ferrules won't fit, clamp won't tighten — https://diysolarforum.com/threads/eco-worthy-10kw-off-grid-ac-wire-clamps.132829/
+- 2026-11-23 | PBO / Boat Safety Scheme | Lithium-ion batteries survey (16 Nov, closes 31 Dec) — https://www.pbo.co.uk/news/lithium-ion-batteries-survey-108027
 
 ## On the Bench — YouTube Videos Already Featured
 
@@ -540,3 +557,8 @@ Before writing a new edition, the agent reads this file end-to-end and skips any
 - 2026-11-16 | `9dafo24sUI0` | DIY Solar Power with Will Prowse — I Left a Lithium Battery Outside in Las Vegas for 5 Years (9 Nov 2026) (News 3 + Background source)
 - 2026-11-16 | `w37rPsb_YWU` | Cleversolarpower by Nick — I Built A Bluetooth BMS Tool To Monitor Your Battery (13 Nov 2026) (News 4 source)
 (Linked as source only, NOT featured: Prowse `SVm5NpUD_KY` (8 Nov, "Veteran Owned, Eagle Approved, Made in China", Background quotes). Unused in window: Prowse `EW532YFxmF8` (13 Nov, whole-house backup), `wqHAUnoCIQQ` (10 Nov, hand-truck system); HoboTech `-XhbQWtTyEE` (13 Nov, BougeRV diesel heater). Mortons/Trek/Explorist/Panbo/FarOutRide/Current Connected stale; Gnarly Trades channel not found)
+- 2026-11-23 | `komkFokUdPo` | **DIY Solar Power with Will Prowse — Swollen Cells in a $12,000 American Battery: Fortress Power eVault Max** (18 Nov 2026) (FEATURED; maxresdefault; News 1 source)
+- 2026-11-23 | `BzdCg_k8PnQ` | Off-Grid Garage — Correct Battery - BMS Calibration to make SOC accurate or just waste of time and energy? (15 Nov 2026) (News 3 + Background source)
+- 2026-11-23 | `v41e6WIPH04` | Cleversolarpower by Nick — Can a 12V 300Ah Lithium Battery Crank a Diesel? (Load Test) (20 Nov 2026) (Background source; affiliate code)
+(VERIFICATION RECORD 2026-11-23: unused in window — HoboTech `-XhbQWtTyEE` BougeRV heater (13 Nov), HoboTech Black Friday `1ivJIsN-uyo`/`WHXEsPzKJr4`/`Kj7zEOz9dQU`, Prowse `f7Mxbc8p3es` (16 Nov) + `EW532YFxmF8` (13 Nov), Mortons `YJ1p8S3yA2w`)
+
